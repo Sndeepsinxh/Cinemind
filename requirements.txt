@@ -1,0 +1,31 @@
+## Core
+pandas
+numpy
+scipy
+scikit-learn
+
+## NLP / semantic search
+sentence-transformers
+nltk
+spacy
+
+## Sentiment
+vaderSentiment
+
+## Backend
+fastapi
+uvicorn
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic[email]
+python-multipart
+
+## Frontend
+streamlit
+requests
+
+## Dev / visualization
+matplotlib
+plotly
+pytest

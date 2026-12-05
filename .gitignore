@@ -1,0 +1,15 @@
+﻿venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/processed/
+data/*.db
+*.db
+.streamlit/secrets.toml
+.vscode/
+
+*.exe
+/collaborative.py
+/conversational.py
+/hybrid.py
